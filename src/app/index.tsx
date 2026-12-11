@@ -3,7 +3,7 @@ import { Header } from "@/components/header";
 import { Title } from "@/components/title";
 import { View } from "react-native";
 
-export function Home() {
+export default function Index() {
     return (
         <View style={{ flex: 1, padding: 32, paddingTop: 54 }}>
             <Header>
